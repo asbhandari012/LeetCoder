@@ -105,6 +105,7 @@ Feel free to explore the solutions and suggest improvements.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/asbhandari012/LearnGitHub/tree/master/0001-two-sum) |
+| [0045-jump-game-ii](https://github.com/asbhandari012/LearnGitHub/tree/master/0045-jump-game-ii) |
 | [0137-single-number-ii](https://github.com/asbhandari012/LearnGitHub/tree/master/0137-single-number-ii) |
 | [0162-find-peak-element](https://github.com/asbhandari012/LearnGitHub/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/asbhandari012/LearnGitHub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -191,6 +192,7 @@ Feel free to explore the solutions and suggest improvements.
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/asbhandari012/LearnGitHub/tree/master/0045-jump-game-ii) |
 | [0680-valid-palindrome-ii](https://github.com/asbhandari012/LearnGitHub/tree/master/0680-valid-palindrome-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/asbhandari012/LearnGitHub/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/asbhandari012/LearnGitHub/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -292,6 +294,7 @@ Feel free to explore the solutions and suggest improvements.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/asbhandari012/LearnGitHub/tree/master/0045-jump-game-ii) |
 | [1140-stone-game-ii](https://github.com/asbhandari012/LearnGitHub/tree/master/1140-stone-game-ii) |
 | [1301-number-of-paths-with-max-score](https://github.com/asbhandari012/LearnGitHub/tree/master/1301-number-of-paths-with-max-score) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/asbhandari012/LearnGitHub/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
